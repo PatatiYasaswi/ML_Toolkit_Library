@@ -1,0 +1,9 @@
+Metadata-Version: 2.1
+Name: mltoolkit
+Version: 1.0.0
+Summary: Machine Learning Utility Library
+Author: Yasaswi
+Requires-Dist: pandas
+Requires-Dist: numpy
+Requires-Dist: scikit-learn
+Requires-Dist: matplotlib
